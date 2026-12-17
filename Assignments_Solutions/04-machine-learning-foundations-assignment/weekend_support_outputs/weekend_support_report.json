@@ -1,0 +1,18 @@
+{
+    "facts": {
+        "total_tickets": 14,
+        "open_tickets": 10,
+        "unknown_open_waits": 2,
+        "open_by_category": {
+            "delivery": 3,
+            "returns": 3,
+            "payments": 3,
+            "account": 1
+        },
+        "threshold_minutes": 30,
+        "open_at_or_above_threshold": 4,
+        "average_known_open_wait_minutes": 29.75
+    },
+    "summary": "Of the 14 tickets, 10 are currently open: 3 delivery, 3 returns, 3 payments, and 1 account ticket. Among these open tickets, 2 have unknown wait times, 4 have waited at least 30 minutes, and the average known wait is 29.75 minutes. ",
+    "summary_source": "example_groq"
+}
