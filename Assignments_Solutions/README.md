@@ -5,11 +5,10 @@ This repository contains my learning journey, course assignments, implementation
 ## 📚 Repository Structure
 
 ```text
-.
-├── logicmojo_course/    # Original course materials and assignments
+.── Assignments_Solutions/           # My assignment solutions and implementations
 │   └── 03-python-tools-and-data/
-│
-├── solutions/           # My assignment solutions and implementations
+
+├── logicmojo_course/    # Original course materials and assignments
 │   └── 03-python-tools-and-data/
 │
 └── README.md
@@ -36,8 +35,8 @@ This repository contains my learning journey, course assignments, implementation
 
 ## 📝 Assignments & Solutions
 
+- `Assignments_Solutions/` contains my implementations and solutions to the assignments.
 - `logicmojo_course/` contains the original course-provided materials.
-- `solutions/` contains my implementations and solutions to the assignments.
 
 Solutions will be organized module-wise to maintain consistency and make them easy to navigate.
 
